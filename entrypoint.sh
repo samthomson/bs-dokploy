@@ -31,7 +31,7 @@ if [ -n "$ALLOWED_PUBKEYS" ]; then
   for type in "image/*" "video/*" "*"; do
     cat >> /app/config.yml << EOF
     - type: "${type}"
-      expiration: never
+      expiration: 10 years
       pubkeys:
 EOF
     # Split ALLOWED_PUBKEYS by comma and add each
@@ -47,11 +47,11 @@ else
   # No pubkey restriction - allow all authenticated users
   cat >> /app/config.yml << EOF
     - type: "image/*"
-      expiration: never
+      expiration: 10 years
     - type: "video/*"
-      expiration: never
+      expiration: 10 years
     - type: "*"
-      expiration: never
+      expiration: 10 years
 EOF
 fi
 
