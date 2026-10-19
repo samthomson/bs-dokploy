@@ -61,6 +61,7 @@ cat >> /app/config.yml << EOF
 upload:
   enabled: true
   requireAuth: ${REQUIRE_UPLOAD_AUTH}
+  requirePubkeyInRule: true
 
 media:
   enabled: true
