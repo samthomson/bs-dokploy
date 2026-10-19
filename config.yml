@@ -34,6 +34,7 @@ storage:
 upload:
   enabled: true
   requireAuth: true          # require nostr auth for uploads
+  requirePubkeyInRule: true  # invite-only: pubkey must be in a rule's allowlist
 
 media:
   enabled: true
