@@ -39,3 +39,8 @@ upload:
 media:
   enabled: true
   requireAuth: false         # turn off for quick testing, then re-enable
+
+list:
+  enabled: true              # BUD-02 GET /list/:pubkey — needed by the blossom explorer
+  requireAuth: false
+  allowListOthers: true
