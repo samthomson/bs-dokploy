@@ -66,11 +66,6 @@ upload:
 media:
   enabled: true
   requireAuth: ${REQUIRE_MEDIA_AUTH}
-
-list:
-  enabled: true
-  requireAuth: false
-  allowListOthers: true
 EOF
 
 echo "Generated config.yml:"
