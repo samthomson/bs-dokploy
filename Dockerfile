@@ -1,5 +1,5 @@
 # Use the official pre-built image
-FROM ghcr.io/hzrd149/blossom-server:master
+FROM ghcr.io/hzrd149/blossom-server:6.5.0
 
 # Copy your custom config generator script
 COPY entrypoint.sh /app/entrypoint.sh
